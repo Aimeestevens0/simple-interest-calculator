@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simple Interest Calculator</title>
+<style>
+body{font-family:Arial;background:#ecfeff;padding:25px}
+main{max-width:430px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#0e7490;color:white;border:0;cursor:pointer}
+#result{background:#cffafe;padding:15px;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Simple Interest Calculator</h1>
+<label>Principal Amount</label>
+<input id="principal" type="number" min="0" placeholder="Enter amount">
+<label>Annual Interest Rate (%)</label>
+<input id="rate" type="number" min="0" step="any" placeholder="Enter rate">
+<label>Time (Years)</label>
+<input id="time" type="number" min="0" step="any" placeholder="Enter years">
+<button id="calculate">Calculate Interest</button>
+<div id="result">Your result will appear here.</div>
+</main>
+<script>
+const principal=document.getElementById("principal");
+const rate=document.getElementById("rate");
+const time=document.getElementById("time");
+const result=document.getElementById("result");
+
+document.getElementById("calculate").onclick=()=>{
+if(principal.value===""||rate.value===""||time.value===""){
+result.textContent="Please complete all fields.";
+return;
+}
+const p=Number(principal.value);
+const r=Number(rate.value);
+const t=Number(time.value);
+if(!Number.isFinite(p)||!Number.isFinite(r)||!Number.isFinite(t)||p<=0||r<0||t<=0){
+result.textContent="Enter valid positive values.";
+return;
+}
+const interest=(p*r*t)/100;
+result.textContent=
+"Simple Interest: "+interest.toFixed(2)+
+" | Total Amount: "+(p+interest).toFixed(2);
+};
+</script>
+</main>
+</body>
+</html>
