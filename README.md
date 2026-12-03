@@ -10,3 +10,5 @@ A simple tool for calculating interest.
 
 ## Purpose
 To make interest calculations easier.
+## Usage
+Enter the principal, interest rate, and time period to calculate interest.
