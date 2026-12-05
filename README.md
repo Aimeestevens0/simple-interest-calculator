@@ -14,3 +14,5 @@ To make interest calculations easier.
 Enter the principal, interest rate, and time period to calculate interest.
 ## Example
 Calculate $50 interest on $1000 at 5% for one year.
+## Project Goals
+Make basic interest calculations accessible to everyone.
