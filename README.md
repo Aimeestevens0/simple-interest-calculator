@@ -19,3 +19,5 @@ Make basic interest calculations accessible to everyone.
 ## Key Benefits
 - Quick interest calculations
 - Simple financial estimates
+## Future Improvements
+- Support additional interest calculation periods.
